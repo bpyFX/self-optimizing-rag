@@ -1,0 +1,58 @@
+[
+    {
+        "question": "What license is Lumina released under?",
+        "answer": "Apache 2.0 license"
+    },
+    {
+        "question": "What is Lumina's query language called?",
+        "answer": "LumQL"
+    },
+    {
+        "question": "What port does Lumina use for the HTTP ingest API by default?",
+        "answer": "Port 8484"
+    },
+    {
+        "question": "What port does Lumina use for the query API by default?",
+        "answer": "Port 8485"
+    },
+    {
+        "question": "What is the minimum RAM required to run Lumina?",
+        "answer": "4 GB of RAM minimum"
+    },
+    {
+        "question": "What compression algorithm does LCF use?",
+        "answer": "Zstandard compression"
+    },
+    {
+        "question": "What is the default Zstandard compression level in LCF?",
+        "answer": "Level 3"
+    },
+    {
+        "question": "What is the default retention period in Lumina?",
+        "answer": "30 days default retention"
+    },
+    {
+        "question": "Does Lumina support JOIN operations across collections?",
+        "answer": "No, LumQL does not support JOIN operations across collections"
+    },
+    {
+        "question": "What algorithm does LumQL use to compute percentiles?",
+        "answer": "t-digest algorithm"
+    },
+    {
+        "question": "How accurate are the p99 percentile values in LumQL?",
+        "answer": "Exact within 0.1 percent"
+    },
+    {
+        "question": "What size are Lumina storage segments?",
+        "answer": "1 GB segments"
+    },
+    {
+        "question": "What is LCF an abbreviation for?",
+        "answer": "Lumina Columnar Format"
+    },
+    {
+        "question": "Does Lumina require external dependencies like PostgreSQL or Redis?",
+        "answer": "No, Lumina has zero external dependencies and ships as a single static binary"
+    }
+]

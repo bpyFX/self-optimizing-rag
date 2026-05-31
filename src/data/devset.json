@@ -1,0 +1,26 @@
+[
+    {
+        "question": "What is the typical compression ratio Lumina achieves on log data?",
+        "answer": "Between 10x and 20x compression ratio"
+    },
+    {
+        "question": "What are the valid bucket sizes in LumQL?",
+        "answer": "Seconds, minutes, hours, and days (1s, 1m, 1h, 1d)"
+    },
+    {
+        "question": "How much disk space does Lumina need for its binary and metadata?",
+        "answer": "10 GB of disk space"
+    },
+    {
+        "question": "What kind of storage does tiered storage move older segments to?",
+        "answer": "Cheaper object storage like S3"
+    },
+    {
+        "question": "How much slower are queries against tiered segments?",
+        "answer": "Typically 5x to 10x slower"
+    },
+    {
+        "question": "What three clauses are required in a LumQL query?",
+        "answer": "SELECT, FROM, and a time range clause"
+    }
+]
